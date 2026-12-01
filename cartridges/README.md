@@ -35,6 +35,7 @@ Project Lume is powered by a high-performance **DuckDB Columnar Lakehouse**. Unl
 | `botsv1_attack_cartridge.parquet` | Splunk BOTSv1 attack sequence: Joomla brute force (`192.168.250.70`), defacement, and `3791.exe` malware ingress. | Parquet (22.8 MB, 4.5M rows) | Patent 2 & 5: Point-Process Burst Dynamics ($B = 0.94$) & SIMD Columnar Drift. |
 | `botsv2_attack_cartridge.parquet` | Splunk BOTSv2 attack telemetry: adversary C2 callbacks, DNS tunneling, and insider brewing patent exfiltration. | Parquet (195.8 MB, 17.2M rows) | Patent 5 & 7: Beacon Periodicity ($CV < 0.15$) & Courtroom-Grade SQL Forensic Receipts. |
 | `botsv3_attack_cartridge.parquet` | Splunk BOTSv3 multi-cloud telemetry: AWS, Azure AD, Office 365, and Linux privilege escalation. | Parquet (31.4 MB, 2.0M rows) | Patent 2: Cross-Cloud Provenance Graph & Vectorized Drift. |
+| `ib_lume_scenario_cartridge.parquet` | Live GCP sensor & PCAP attack scenario telemetry (Zeek IT + OT/ICS protocols: CIP, ENIP, Modbus, DNP3, BACnet, S7comm, Omron FINS, Suricata, Corelight, and Windows). | Parquet (3.4 MB, 57,629 rows) | Multi-protocol IT/OT threat hunting, PCAP replay, and Zeek detection validation. |
 
 ---
 
